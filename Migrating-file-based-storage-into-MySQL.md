@@ -13,7 +13,7 @@ Please note that the tool to migrate is currently in alpha state. And that there
 ## How to migrate it:
 1. Configure your MySQL server settings in the plugins config.yml. Don't start the server just set it up.
 2. Download the [database converter](http://ci.pcgamingfreaks.at/job/Bukkit_MarriageMaster_FilesToMySQLConverter/lastSuccessfulBuild/artifact/target/MarriageMaster_FilesToMySQLConverter-1.0-SNAPSHOT.jar) and put it next to the plugins config.yml an the players folder.
-3. Start it from the command line (java -jar MarriageMaster_FilesToMySQLConverter-1.0-SNAPSHOT.jar)
+3. Start it from the command line (java -jar MarriageMaster_FilesToMySQLConverter-1.0-SNAPSHOT.jar).
 4. Wait till the program is finished.
 5. Now you should be able to start the server and use the MySQL database.
 
