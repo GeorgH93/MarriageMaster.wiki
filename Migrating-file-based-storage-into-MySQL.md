@@ -1,6 +1,6 @@
 # Migrating file based storage into MySQL:
 This article describes how to migrate from the file based storage back-end to a MySQL database server.
-Please note that the tool to migrate is currently in alpha state. And that there are some bugs.
+Please note that the tool to migrate is currently in alpha state and that there are probably some bugs.
 
 ## Requirements:
 * MySQL server to migrate to
