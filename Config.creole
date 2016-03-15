@@ -1,7 +1,7 @@
 == Configuration ==
 
 * UseBungeeCord
-** Description: Use BungeeCord or not, [[http://dev.bukkit.org/bukkit-plugins/marriage-master/pages/bungee/|more details]].
+** Description: Use BungeeCord or not, [[more details|http://dev.bukkit.org/bukkit-plugins/marriage-master/pages/bungee/]].
 ** Default: false
 ** Options: true/false
 * Permissions
