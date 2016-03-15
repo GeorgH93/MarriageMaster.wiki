@@ -1,18 +1,18 @@
 |        Permission        	| Description 	| Default 	| marry.user 	| marry.admin 	| marry.bypass 	| marry.chat.* 	|
 |:------------------------:	|:-----------:	|:-------:	|:----------:	|:-----------:	|:------------:	|:------------:	|
-| marry.list               	|             	|    X    	|      X     	|             	|              	|              	|
-| marry.pvp                	|             	|    X    	|      X     	|             	|              	|              	|
-| marry.tp                 	|             	|    X    	|      X     	|             	|              	|              	|
-| marry.home               	|             	|    X    	|      X     	|             	|              	|              	|
-| marry.chat               	|             	|    X    	|      X     	|             	|              	|       X      	|
-| marry.chat.color         	|             	|    X    	|      X     	|             	|              	|       X      	|
-| marry.chat.format        	|             	|    X    	|      X     	|             	|              	|       X      	|
+| marry.list               	|             	|   true  	|      X     	|             	|              	|              	|
+| marry.pvp                	|             	|   true  	|      X     	|             	|              	|              	|
+| marry.tp                 	|             	|   true  	|      X     	|             	|              	|              	|
+| marry.home               	|             	|   true  	|      X     	|             	|              	|              	|
+| marry.chat               	|             	|   true  	|      X     	|             	|              	|       X      	|
+| marry.chat.color         	|             	|   true  	|      X     	|             	|              	|       X      	|
+| marry.chat.format        	|             	|   true  	|      X     	|             	|              	|       X      	|
 | marry.chat.magic         	|             	|    OP   	|      X     	|             	|              	|       X      	|
-| marry.gift               	|             	|    X    	|      X     	|             	|              	|              	|
-| marry.backpack           	|             	|    X    	|      X     	|             	|              	|              	|
-| marry.kiss               	|             	|    X    	|      X     	|             	|              	|              	|
-| marry.selfmarry          	|             	|    X    	|      X     	|             	|              	|              	|
-| marry.changesurname      	|             	|    X    	|      X     	|             	|              	|              	|
+| marry.gift               	|             	|   true  	|      X     	|             	|              	|              	|
+| marry.backpack           	|             	|   true  	|      X     	|             	|              	|              	|
+| marry.kiss               	|             	|   true  	|      X     	|             	|              	|              	|
+| marry.selfmarry          	|             	|   true  	|      X     	|             	|              	|              	|
+| marry.changesurname      	|             	|   true  	|      X     	|             	|              	|              	|
 | marry.priest             	|             	|    OP   	|            	|      X      	|              	|              	|
 | marry.setpriest          	|             	|    OP   	|            	|      X      	|              	|              	|
 | marry.reload             	|             	|    OP   	|            	|      X      	|              	|              	|
