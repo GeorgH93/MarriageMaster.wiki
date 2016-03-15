@@ -48,7 +48,7 @@
 ** Default: false
 ** Options: true/false
 * UseMinepacks
-** Description: Defines if you wanna use [[http://dev.bukkit.org/bukkit-plugins/minepacks/|Minepacks]] integration
+** Description: Defines if you wanna use [[Minepacks|http://dev.bukkit.org/bukkit-plugins/minepacks/]] integration
 ** Default: false
 ** Options: true/false
 * UseUUIDs
@@ -176,7 +176,7 @@
 
 === Misc ===
 * Metrics
-** Description: Enables/Disables the sending of server information to mcstats.org - [[http://dev.bukkit.org/bukkit-plugins/marriage-master/pages/metrics/|more details]]
+** Description: Enables/Disables the sending of server information to mcstats.org - [[more details|http://dev.bukkit.org/bukkit-plugins/marriage-master/pages/metrics/]]
 ** Default: true
 ** Options: true/false
 * AutoUpdate
