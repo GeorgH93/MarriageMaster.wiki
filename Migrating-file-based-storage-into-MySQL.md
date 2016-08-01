@@ -7,7 +7,7 @@ Please note that the tool to migrate is currently in alpha state and that there 
 * Ability to run java applications
 * Some time (if you have a lot of players it may take some minutes to migrate the database)
 * The database converter
-* * Download: http://ci.pcgamingfreaks.at/job/Bukkit_MarriageMaster_FilesToMySQLConverter/lastSuccessfulBuild/artifact/target/MarriageMaster_FilesToMySQLConverter-1.0-SNAPSHOT.jar
+* * Download: https://ci.pcgamingfreaks.at/job/MarriageMaster%20FilesToMySQLConverter/lastSuccessfulBuild/artifact/target/MarriageMaster_FilesToMySQLConverter-1.0-SNAPSHOT.jar
 * * Source Code: https://github.com/GeorgH93/Bukkit_MarriageMaster/tree/FilesToMySQLConverter
 
 ## How to migrate it:
