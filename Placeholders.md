@@ -25,6 +25,7 @@ The placeholders are build up %marriagemaster_<Identifier>%. The <Identifier> ge
 
 
 Placeholders that are available if polygamy is enabled in the settings:
+
 | Identifier                | Aliases                                                 | Description |
 |---------------------------|---------------------------------------------------------|-------------|
 | NearestPartnerName        | Nearest_PartnerName, Nearest_Partner_Name               |             |
