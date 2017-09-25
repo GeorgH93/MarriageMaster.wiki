@@ -132,6 +132,9 @@
 * Password
 ** Description: Defines the database password.
 ** Default: minecraft
+* Properties
+** Description: Defines the MySQL connection properties. Example: {{{Properties: ["useSSL=false"]}}}
+** Default: []
 ==== Tables ====
 * User
 ** Description: Allows you to set the table where the plugin gets the playerids from. Can be used to save memory (sharing player list with other plugins, in this case used table musst contain player_id, name and uuid (only if you use uuids))
