@@ -1,3 +1,5 @@
+The table lists all the permissions, their defaults and in which groups they are included.
+
 |        Permission        	| Description 	| Default 	| marry.user 	| marry.admin 	| marry.bypass 	| marry.chat.* 	|
 |:------------------------:	|:-----------:	|:-------:	|:----------:	|:-----------:	|:------------:	|:------------:	|
 | marry.list               	|             	|   true  	|      X     	|             	|              	|              	|
