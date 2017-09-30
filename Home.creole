@@ -1,1 +1,9 @@
-Welcome to the MarriageMaster wiki!
+Welcome to the Marriage Master wiki!
+
+Marriage Master V1.X:
+* [[https://github.com/GeorgH93/MarriageMaster/wiki/Config|Configuration]]
+* [[https://github.com/GeorgH93/MarriageMaster/wiki/Migrating-file-based-storage-into-MySQL|Migrating file based storage into MySQL]]
+* [[https://github.com/GeorgH93/MarriageMaster/wiki/Permissions-Bukkit-or-Spigot-for-MM-V1.X|Permissions]]
+
+Marriage Master V2.X:
+* [[https://github.com/GeorgH93/MarriageMaster/wiki/Placeholders|Placeholders]]
