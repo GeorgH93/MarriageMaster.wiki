@@ -21,4 +21,4 @@ If you would like to migrate your old file based database to a MySQL one you wil
 
 ## Known bugs:
 * May cause errors on not empty tables
-* Marriage date get replaced with migration date
+* Marriage date get replaced with migrated date
