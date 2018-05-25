@@ -4,7 +4,7 @@ This page is currently work in progress!
 Marriage Master V2.X provides placeholders for [DeluxeChat](https://www.spigotmc.org/resources/deluxechat.1277/), the [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/) and [Clips PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 
 
-The placeholders are build up %marriagemaster_{Identifier}%. The <Identifier> gets replaced with one of the placeholder names from the list below, the Identifier aren't case sensitive.
+The placeholders are build up %marriagemaster_{Identifier}%. The {Identifier} gets replaced with one of the placeholder names from the list below, the identifiers aren't case sensitive.
 
 | Identifier         | Aliases                   | Description |
 |--------------------|---------------------------|-------------|
@@ -39,3 +39,4 @@ Placeholders that are available if polygamy is enabled in the settings:
 | PartnerCount              | Partner_Count                                           |             |
 | PartnerList               | Partner_List, PartnerNameList, Partner_Name_List        |             |
 | PartnerDisplayNameList    | PartnerDisplayName_List, Partner_DisplayName_List       |             |
+
