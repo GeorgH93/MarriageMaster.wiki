@@ -1,0 +1,1 @@
+Marriage Master V2.X features a API to allow other plugins to extend it's functionality.
