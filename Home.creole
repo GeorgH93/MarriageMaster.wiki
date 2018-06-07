@@ -6,5 +6,6 @@ Marriage Master V1.X:
 * [[Permissions|https://github.com/GeorgH93/MarriageMaster/wiki/Permissions-Bukkit-or-Spigot-for-MM-V1.X]]
 
 Marriage Master V2.X:
+* [[API|https://github.com/GeorgH93/MarriageMaster/wiki/API]]
 * [[Permissions|https://github.com/GeorgH93/MarriageMaster/wiki/Permissions]]
 * [[Placeholders|https://github.com/GeorgH93/MarriageMaster/wiki/Placeholders]]
