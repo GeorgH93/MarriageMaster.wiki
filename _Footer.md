@@ -1,1 +1,1 @@
-[spigotmc.org](https://www.spigotmc.org/resources/19273/) ⚫ [dev.bukkit.org](https://dev.bukkit.org/projects/marriage-master) ⚫ [Build Server](https://ci.pcgamingfreaks.at/job/MarriageMaster/)
+<p style="text-align: center;">[spigotmc.org](https://www.spigotmc.org/resources/19273/) ⚫ [dev.bukkit.org](https://dev.bukkit.org/projects/marriage-master) ⚫ [Build Server](https://ci.pcgamingfreaks.at/job/MarriageMaster/)</p>
