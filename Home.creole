@@ -4,6 +4,7 @@ Marriage Master V1.X:
 * [[Configuration|https://github.com/GeorgH93/MarriageMaster/wiki/Config]]
 * [[Migrating file based storage into MySQL|https://github.com/GeorgH93/MarriageMaster/wiki/Migrating-file-based-storage-into-MySQL]]
 * [[Permissions|https://github.com/GeorgH93/MarriageMaster/wiki/Permissions-Bukkit-or-Spigot-for-MM-V1.X]]
+* [[Placeholder API (PAPI)|https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#marriagemaster]]
 
 Marriage Master V2.X:
 * [[API|https://github.com/GeorgH93/MarriageMaster/wiki/API]]
