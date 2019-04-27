@@ -1,7 +1,7 @@
 This page is currently work in progress!
 
 
-Marriage Master V2.X provides placeholders for [DeluxeChat](https://www.spigotmc.org/resources/deluxechat.1277/), the [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/) and [Clips PlaceholderAPI (PAPI)](https://www.spigotmc.org/resources/placeholderapi.6245/). Marriage Master V2.X provides it's own placeholders, there is no need to install anything additional to use them.
+Marriage Master **V2.X** provides placeholders for [DeluxeChat](https://www.spigotmc.org/resources/deluxechat.1277/), the [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/) and [Clips PlaceholderAPI (PAPI)](https://www.spigotmc.org/resources/placeholderapi.6245/). Marriage Master V2.X provides it's own placeholders, there is no need to install anything additional to use them.
 
 
 The placeholders are build up %marriagemaster_{Identifier}%. The {Identifier} gets replaced with one of the placeholder names from the list below, the identifiers aren't case sensitive.
