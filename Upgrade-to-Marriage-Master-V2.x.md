@@ -20,3 +20,5 @@ This page contains all the information necessary to successfully upgrade your se
 
 * Dropped support for Java 7
 * Dropped support for Minecraft version older than Minecraft 1.7
+* Dropped support for Vault version below 1.4. Sorry for that, but the version is way too old!
+* Dropped support for Minepacks version below 1.17.7
