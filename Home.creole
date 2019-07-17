@@ -6,7 +6,8 @@ Marriage Master v1.X:
 * [[Placeholder API (PAPI)|https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#marriagemaster]]
 
 Marriage Master v2.X:
-* [[API|https://github.com/GeorgH93/MarriageMaster/wiki/API]]
+* [[API|https://github.com/GeorgH93/MarriageMaster/tree/API]]
+* [[Configuration|https://github.com/GeorgH93/MarriageMaster/blob/master/resources/config.yml]]
 * [[Permissions|https://github.com/GeorgH93/MarriageMaster/wiki/Permissions]]
 * [[Placeholders|https://github.com/GeorgH93/MarriageMaster/wiki/Placeholders]]
 * [[Upgrade to v2.X|https://github.com/GeorgH93/MarriageMaster/wiki/Upgrade-to-Marriage-Master-V2.x]]
