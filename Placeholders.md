@@ -1,13 +1,13 @@
-This page is currently work in progress!
+Marriage Master **V2.X** provides placeholders for [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/) and [Clips PlaceholderAPI (PAPI)](https://www.spigotmc.org/resources/placeholderapi.6245/).
 
+**Important for PlaceholderAPI users:**
+DO NOT INSTALL THE MarriageMaster eCloud extension! It is not needed and will not work with Marriage Master v2.0!!!
 
-Marriage Master **V2.X** provides placeholders for [DeluxeChat](https://www.spigotmc.org/resources/deluxechat.1277/), the [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/) and [Clips PlaceholderAPI (PAPI)](https://www.spigotmc.org/resources/placeholderapi.6245/). Marriage Master V2.X provides it's own placeholders, there is no need to install anything additional to use them.
-
-
-The placeholders are build up %marriagemaster_{Identifier}%. The {Identifier} gets replaced with one of the placeholder names from the list below, the identifiers aren't case sensitive.
+# Placeholders
+All placeholders listed bellow a prefixed with `marriagemaster_` so for example the `IsMarried` placeholder to use would be `marriagemaster_IsMarried` resulting in `%marriagemaster_ismarried%` for PAPI and `{marriagemaster_ismarried}` for MVdWPlaceholderAPI.
 
 | Identifier         | Aliases                   | Description |
-|--------------------|---------------------------|-------------|
+|:-------------------|:--------------------------|:------------|
 | StatusHeart        | Status_Heart              |             |
 | MagicHeart         | Magic_Heart               |             |
 | Heart              | Married                   |             |
@@ -16,7 +16,7 @@ The placeholders are build up %marriagemaster_{Identifier}%. The {Identifier} ge
 | Partner            | PartnerName, Partner_Name |             |
 | PartnerDisplayName | Partner_DisplayName       |             |
 | Surname            |                           |             |
-| HasHome            |                           |             |
+| HasHome            | Has_Home                  |             |
 | HomeX              | Home_X                    |             |
 | HomeY              | Home_Y                    |             |
 | HomeZ              | Home_Z                    |             |
@@ -24,10 +24,10 @@ The placeholders are build up %marriagemaster_{Identifier}%. The {Identifier} ge
 
 
 
-Placeholders that are available if polygamy is enabled in the settings:
+Placeholders that are available if multiple partners are allowed on the server:
 
 | Identifier                | Aliases                                                 | Description |
-|---------------------------|---------------------------------------------------------|-------------|
+|:--------------------------|:--------------------------------------------------------|:------------|
 | NearestPartnerName        | Nearest_PartnerName, Nearest_Partner_Name               |             |
 | NearestPartnerDisplayName | Nearest_PartnerDisplayName, Nearest_Partner_DisplayName |             |
 | NearestSurname            | Nearest_Surname                                         |             |
