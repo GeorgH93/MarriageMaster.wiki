@@ -8,7 +8,8 @@ This page contains all the information necessary to successfully upgrade your se
 1. Make sure your server fulfills the changed requirements.
 2. Backup
 3. Install the update
-4. Update permissions, config file and language file
+4. (PlacehoderAPI only) If you are using the MarriageMaster ecloud, remove it! Marriage Master v2 provides the placeholders directly to PAPI.
+5. Update permissions, config file and language file
 
 ## Requirements
 
