@@ -1,8 +1,5 @@
 Marriage Master **V2.X** provides placeholders for [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/) and [Clips PlaceholderAPI (PAPI)](https://www.spigotmc.org/resources/placeholderapi.6245/).
 
-**Important for PlaceholderAPI users:**
-DO NOT INSTALL THE MarriageMaster eCloud extension! It is not needed and will not work with Marriage Master v2.0!!!
-
 # Placeholders
 All placeholders listed bellow a prefixed with `marriagemaster_` so for example the `IsMarried` placeholder to use would be `marriagemaster_IsMarried` resulting in `%marriagemaster_ismarried%` for PAPI and `{marriagemaster_ismarried}` for MVdWPlaceholderAPI.
 
