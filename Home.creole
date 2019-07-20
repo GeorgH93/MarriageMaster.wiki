@@ -3,7 +3,6 @@ Welcome to the Marriage Master wiki!
 Marriage Master v1.X:
 * [[Configuration|https://github.com/GeorgH93/MarriageMaster/wiki/Config]]
 * [[Permissions|https://github.com/GeorgH93/MarriageMaster/wiki/Permissions-Bukkit-or-Spigot-for-MM-V1.X]]
-* [[Placeholder API (PAPI)|https://github.com/help-chat/PlaceholderAPI/wiki/Placeholders#marriagemaster]]
 
 Marriage Master v2.X:
 * [[API|https://github.com/GeorgH93/MarriageMaster/tree/API]]
