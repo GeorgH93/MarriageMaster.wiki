@@ -1,10 +1,5 @@
 Welcome to the Marriage Master wiki!
 
-Marriage Master v1.X:
-* [[Configuration|https://github.com/GeorgH93/MarriageMaster/wiki/Config]]
-* [[Permissions|https://github.com/GeorgH93/MarriageMaster/wiki/Permissions-Bukkit-or-Spigot-for-MM-V1.X]]
-
-Marriage Master v2.X:
 * [[API|https://github.com/GeorgH93/MarriageMaster/tree/API]]
 * [[Configuration|https://github.com/GeorgH93/MarriageMaster/blob/master/resources/config.yml]]
 * [[Permissions|https://github.com/GeorgH93/MarriageMaster/wiki/Permissions]]
