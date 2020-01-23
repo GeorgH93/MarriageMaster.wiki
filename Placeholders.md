@@ -5,7 +5,7 @@ All placeholders listed bellow a prefixed with `marriagemaster_` so for example 
 
 | Identifier         | Aliases                   | Description                                                                              |
 |:-------------------|:--------------------------|:-----------------------------------------------------------------------------------------|
-| StatusHeart        | Status_Heart              | A red ❤ for married players and a gray ❤ for not married players                        |
+| StatusHeart        | Status_Heart              | A red ❤ for married players and a gray ❤ for unmarried players                        |
 | MagicHeart         | Magic_Heart               | A colored ❤ if the player is married, the color is random but the same for both partners |
 | Heart              | Married                   | A ❤ if the player is married                                                             |
 | IsMarried          |                           | The marriage status of the player as a boolean                                           |
@@ -56,7 +56,7 @@ The possible keys are:
 * `Boolean.True` for boolean placeholders if they are true
 * `Boolean.False` for boolean placeholders if they are false
 * `Married` the text or format that should be used if the player is married
-* `NotMarried` the text that should be used if the player is not married
+* `NotMarried` the text that should be used if the player is unmarried
 * `NoHome` the text that should be used if the player does not have a home (only for the home location placeholders)
 * `Separator` the separator that should be used for the list placeholders
 
@@ -85,7 +85,7 @@ Boolean placeholders can be formatted with the keys `Boolean.True` and `Boolean.
 Which will return `yes` for married players and `no` for unmarried players.
 
 ### Static placeholders
-Static placeholders will show a fixed text if a player is married and another if the player is not married.
+Static placeholders will show a fixed text if a player is married and another if the player is unmarried.
 
 #### Example:
 ```yaml
@@ -93,4 +93,4 @@ Static placeholders will show a fixed text if a player is married and another if
     Married: "&c<heart>&f"
     NotMarried: ""
 ```
-Which will show a red ❤ if the player is married and nothing if the player is not married.
+Which will show a red ❤ if the player is married and nothing if the player is unmarried.
