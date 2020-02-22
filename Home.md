@@ -1,7 +1,7 @@
 Welcome to the Marriage Master wiki!
 
-* [API](https://github.com/GeorgH93/MarriageMaster/tree/API)
-* [Configuration](https://github.com/GeorgH93/MarriageMaster/blob/master/resources/config.yml)
+* [API](https://github.com/GeorgH93/MarriageMaster/tree/master/MarriageMaster-API)
+* [Configuration](https://github.com/GeorgH93/MarriageMaster/blob/master/MarriageMaster/resources/config.yml)
 * [Permissions](https://github.com/GeorgH93/MarriageMaster/wiki/Permissions)
 * [Placeholders](https://github.com/GeorgH93/MarriageMaster/wiki/Placeholders)
 * [Upgrade to v2.X](https://github.com/GeorgH93/MarriageMaster/wiki/Upgrade-to-Marriage-Master-V2.x)
