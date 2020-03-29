@@ -21,6 +21,7 @@ The table lists all the permissions, their defaults and in which groups they are
 |       marry.selfdivorce       |             |  true   |     X      |             |              |              |              |
 |      marry.changesurname      |             |  true   |     X      |             |              |              |              |
 |         marry.accept          |             |  true   |     X      |             |              |              |              |
+|       marry.listpriests       |             |  true   |     X      |             |              |              |              |
 |         marry.priest          |             |   OP    |            |      X      |              |              |              |
 |        marry.setpriest        |             |   OP    |            |      X      |              |              |              |
 |         marry.reload          |             |   OP    |            |      X      |              |              |              |
