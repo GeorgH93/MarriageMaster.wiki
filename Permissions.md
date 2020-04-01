@@ -35,6 +35,7 @@ The table lists all the permissions, their defaults and in which groups they are
 | marry.bypass.backpackgamemode |             |   OP    |            |      X      |      X       |              |              |
 |  marry.bypass.worldblacklist  |             |   OP    |            |      X      |      X       |              |              |
 |  marry.bypass.tpconfirmation  |             |   OP    |            |      X      |      X       |              |              |
+|      marry.bypass.vanish      |             |   OP    |            |      X      |      X       |              |              |
 |       marry.home.others       |             |   OP    |            |      X      |              |              |              |
 |  marry.autoaccept.tprequest   |             |  false  |            |             |              |              |              |
 |   marry.listenchat.autojoin   |             |  false  |            |             |              |              |              |
