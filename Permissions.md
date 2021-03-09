@@ -31,7 +31,9 @@ The table lists all the permissions, their defaults and in which groups they are
 |     marry.offlinedivorce      |             |   OP    |            |      X      |              |              |              |
 |      marry.bypass.delay       |             |   OP    |            |      X      |      X       |              |              |
 |    marry.bypass.rangelimit    |             |   OP    |            |      X      |      X       |              |              |
-|   marry.bypass.giftgamemode   |             |   OP    |            |      X      |      X       |              |              |
+|   marry.bypass.gift.gamemode  |             |   OP    |            |      X      |      X       |              |              |
+|   marry.bypass.gift.world     |             |   OP    |            |      X      |      X       |              |              |
+|  marry.bypass.gift.itemfilter |             |   OP    |            |      X      |      X       |              |              |
 | marry.bypass.backpackgamemode |             |   OP    |            |      X      |      X       |              |              |
 |  marry.bypass.worldblacklist  |             |   OP    |            |      X      |      X       |              |              |
 |  marry.bypass.tpconfirmation  |             |   OP    |            |      X      |      X       |              |              |
