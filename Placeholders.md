@@ -1,7 +1,7 @@
 Marriage Master **V2.X** provides placeholders for [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/) and [Clips PlaceholderAPI (PAPI)](https://www.spigotmc.org/resources/placeholderapi.6245/).
 
 # Placeholders
-All placeholders listed bellow a prefixed with `marriagemaster_` so for example the `IsMarried` placeholder to use would be `marriagemaster_IsMarried` resulting in `%marriagemaster_ismarried%` for PAPI and `{marriagemaster_ismarried}` for MVdWPlaceholderAPI.
+All placeholders listed bellow have to be prefixed with `marriagemaster_` so for example, to use the `IsMarried` placeholder you have to use `marriagemaster_IsMarried` resulting in `%marriagemaster_ismarried%` for PAPI and `{marriagemaster_ismarried}` for MVdWPlaceholderAPI.
 
 | Identifier         | Aliases                   | Description                                                                              |
 |:-------------------|:--------------------------|:-----------------------------------------------------------------------------------------|
